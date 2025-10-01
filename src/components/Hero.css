@@ -1,0 +1,37 @@
+.hero {
+  background-color: #f7f9fc;
+  padding: 60px 0;
+  color: #0f1e40;
+}
+
+.hero-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.hero-text {
+  max-width: 500px;
+}
+
+.hero-text h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.hero-text p {
+  font-size: 1.125rem;
+  margin-bottom: 30px;
+}
+
+.hero-btn {
+  font-size: 1.125rem;
+}
+
+.hero-image img {
+  width: 400px;
+  border-radius: 12px;
+  object-fit: cover;
+}
